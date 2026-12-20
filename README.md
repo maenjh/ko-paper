@@ -47,6 +47,8 @@ Claude Code나 Codex에 스킬로 설치하면 "이 논문 번역해줘" 한마�
 
 ## 스킬로 설치 (권장)
 
+로컬에 `uv`·Python 3.12·BabelDOC을 설치하기 전에 먼저 한 편 시험해 보려면, [브라우저에서 영문 논문 PDF 한글 번역 실행하기](https://socialistic.ai/ko/skill/ko-paper-fa4e5f?utm_source=github&utm_medium=readme&utm_campaign=20261213-static-page-skill-creators&utm_content=hyperlink) 입구에서 바로 실행할 수 있다(방문자 개인 구독·API 키 불필요).
+
 준비물: [Claude Code](https://claude.com/claude-code) 또는 [Codex](https://github.com/openai/codex) 로그인,
 [uv](https://docs.astral.sh/uv/), git. BabelDOC과 Python 의존성은 처음 실행할 때 자동으로 설치된다.
 번역 백엔드는 `claude`가 있으면 Claude Code, 없고 `codex`만 있으면 Codex로 자동으로 고른다.
